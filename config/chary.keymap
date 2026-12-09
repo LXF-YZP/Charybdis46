@@ -6,7 +6,7 @@
 
 #define DEFAULT 0
 #define NUMBER  1
-#define SYMBOL  2
+#define MOUSE   2
 #define HOTKEY  3
 
 
@@ -20,54 +20,54 @@
 
         lup {
             bindings = <&kp UP>;
-            key-positions = <15 16>;
+            key-positions = <27 28>;
             layers = <0 1>;
             timeout-ms = <50>;
         };
 
         ldown {
             bindings = <&kp DOWN>;
-            key-positions = <36 37>;
+            key-positions = <48 49>;
             timeout-ms = <50>;
         };
 
         lleft {
             bindings = <&kp LEFT>;
-            key-positions = <26 27>;
+            key-positions = <38 39>;
             layers = <0 1>;
             timeout-ms = <50>;
         };
 
         lright {
             bindings = <&kp RIGHT>;
-            key-positions = <27 28>;
+            key-positions = <39 40>;
             layers = <0 1>;
             timeout-ms = <50>;
         };
 
         rup {
             bindings = <&kp UP>;
-            key-positions = <19 20>;
+            key-positions = <31 32>;
             layers = <0 1>;
             timeout-ms = <50>;
         };
 
         rdown {
             bindings = <&kp DOWN>;
-            key-positions = <39 40>;
+            key-positions = <51 52>;
             timeout-ms = <50>;
         };
 
         rleft {
             bindings = <&kp LEFT>;
-            key-positions = <31 32>;
+            key-positions = <43 44>;
             layers = <0 1>;
             timeout-ms = <50>;
         };
 
         rright {
             bindings = <&kp RIGHT>;
-            key-positions = <32 33>;
+            key-positions = <44 45>;
             layers = <0 1>;
             timeout-ms = <50>;
         };
@@ -80,6 +80,7 @@
         default_layer {
             label = "DEFAULT";
             bindings = <
+&kp ESC       &kp N1  &kp N2         &kp N3        &kp N4     &kp N5           &kp N6         &kp N7     &kp N8     &kp N9     &kp N0    &kp BACKSPACE
 &lt 2 TAB     &kp Q   &kp W          &kp E         &kp R      &kp T            &kp Y          &kp U      &kp I      &kp O      &kp P     &lt 2 EQUAL
 &kp CAPSLOCK  &kp A   &kp S          &kp D         &kp F      &kp G            &kp H          &kp J      &kp K      &kp L      &kp SEMI  &kp SQT
 &kp LSHFT     &kp Z   &kp X          &kp C         &kp V      &kp B            &kp N          &kp M      &kp COMMA  &kp DOT    &kp FSLH  &kp RSHFT
@@ -90,6 +91,7 @@
         number_layer {
             label = "NUMBER";
             bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &kp F12  &kp F1  &kp F2    &kp F3    &kp F4     &kp F5  &kp F6  &kp F7     &kp F8     &kp F9      &kp F10      &kp F11
 &trans  &kp N1         &kp N2        &kp N3         &kp N4      &kp N5      &kp N6  &kp N7   &kp N8   &kp N9    &kp N0  &trans
 &trans    &kp EXCL   &kp AT  &kp POUND  &kp DLLR  &kp PRCNT   &kp CARET   &kp AMPS  &kp STAR  &kp LPAR   &kp RPAR        &trans
@@ -97,9 +99,10 @@
             >;
         };
 
-        symbol_layer {
-            label = "SYMBOL";
+        mouse_layer {
+            label = "MOUSE";
             bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &kp KP_N7    &kp KP_N8        &kp KP_N9      &kp KP_SLASH      &kp UNDER           &none  &mkp LCLK  &none  &mkp RCLK  &none  &trans
 &trans  &kp KP_N4    &kp KP_N5        &kp KP_N6      &kp KP_ASTERISK   &kp CARET           &mkp MCLK  &mkp LCLK  &kp UP  &mkp RCLK  &none  &trans
 &trans  &kp KP_N1    &kp KP_N2        &kp KP_N3      &kp KP_SUBTRACT   &kp PRCNT           &kp PG_DN  &mkp LCLK  &kp DOWN  &kp RIGHT &none  &trans
@@ -110,8 +113,7 @@
         hotkey_layer {
             label = "HOTKEY";
             bindings = <
-
-
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
                        &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &bt BT_CLR    &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &bt BT_CLR
 &sys_reset    &none         &none         &none         &none         &out OUT_USB  &out OUT_USB  &none         &none         &none         &none         &sys_reset
 &none         &none         &none         &none         &none         &out OUT_BLE  &out OUT_BLE  &none         &none         &none         &none         &none

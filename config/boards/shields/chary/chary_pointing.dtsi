@@ -44,7 +44,7 @@
         compatible = "zmk,input-listener";
         status = "disabled";
         device = <&trackball_split>;
-        #include "chary_pointer_processors.dtsi"
+        #include "chary_scroll_processors.dtsi"
     };
 
     right_trackball_listener: right_trackball_listener {
